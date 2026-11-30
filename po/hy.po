@@ -3,105 +3,105 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-30 16:57+0000\n"
-"PO-Revision-Date: 2024-08-07 18:16+0000\n"
-"Last-Translator: anonymous <noreply@weblate.org>\n"
-"Language-Team: Armenian <https://l10n.elementary.io/projects/switchboard/"
-"switchboard-plug-printers/hy/>\n"
+"PO-Revision-Date: 2026-12-01 19:05+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
+"printers/hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.6.2\n"
+"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2017-03-07 06:09+0000\n"
 
 #: src/Plug.vala:23
 msgid "Printers"
-msgstr ""
+msgstr "Տպիչներ"
 
 #: src/Plug.vala:24
 msgid "Configure printers, manage print queues, and view ink levels"
-msgstr ""
+msgstr "Կազմաձևել տպիչները, կառավարել տպման հերթերն և դիտել թանաքի մակարդակները"
 
 #: src/Plug.vala:44
 msgid "No Printers Available"
-msgstr ""
+msgstr "Հասանելի տպիչներ չկան"
 
 #: src/Plug.vala:45
 msgid "Connect to a printer by clicking the icon in the toolbar below."
-msgstr ""
+msgstr "Միացեք տպիչի՝ սեղմելով ներքևի գործիքագոտու պատկերակը։"
 
 #: src/PrinterList.vala:41
 msgid "Add Printer…"
-msgstr ""
+msgstr "Ավելացնել տպիչ…"
 
 #: src/PrinterPage.vala:26
 msgid "Print Queue"
-msgstr ""
+msgstr "Տպման հերթ"
 
 #: src/PrinterPage.vala:27
 msgid "Page Setup"
-msgstr ""
+msgstr "Էջի կարգաբերում"
 
 #: src/PrinterPage.vala:28
 msgid "Settings & Supplies"
-msgstr ""
+msgstr "Կարգավորումներ և պարագաներ"
 
 #: src/PrinterPage.vala:49
 msgid "Set as Default"
-msgstr ""
+msgstr "Սահմանել որպես լռելյայն"
 
 #: src/PrinterPage.vala:53
 msgid "Print Test Page"
-msgstr ""
+msgstr "Տպել փորձնական էջ"
 
 #. / TRANSLATORS: Name of the test page job
 #: src/PrinterPage.vala:112
 msgid "Test page"
-msgstr ""
+msgstr "Փորձնական էջ"
 
 #. / Tranlators: This is a protocol name, please keep the (https).
 #: src/Dialogs/AddDialog.vala:12
 msgid "Internet Printing Protocol (https)"
-msgstr ""
+msgstr "Internet Printing Protocol (https)"
 
 #. / Tranlators: This is a protocol name, please keep the (http).
 #: src/Dialogs/AddDialog.vala:14
 msgid "Internet Printing Protocol (http)"
-msgstr ""
+msgstr "Internet Printing Protocol (http)"
 
 #. / Tranlators: This is a protocol name, please keep the (ipp).
 #: src/Dialogs/AddDialog.vala:16
 msgid "Internet Printing Protocol (ipp)"
-msgstr ""
+msgstr "Internet Printing Protocol (ipp)"
 
 #. / Tranlators: This is a protocol name, please keep the (ipps).
 #: src/Dialogs/AddDialog.vala:18
 msgid "Internet Printing Protocol (ipps)"
-msgstr ""
+msgstr "Internet Printing Protocol (ipps)"
 
 #. / Tranlators: This is a protocol name, please keep the (ipp14).
 #: src/Dialogs/AddDialog.vala:20
 msgid "Internet Printing Protocol (ipp14)"
-msgstr ""
+msgstr "Internet Printing Protocol (ipp14)"
 
 #. / Tranlators: This is a protocol name.
 #: src/Dialogs/AddDialog.vala:22
 msgid "LPD/LPR Host or Printer"
-msgstr ""
+msgstr "LPD/LPR հոսթ կամ տպիչ"
 
 #. / Tranlators: This is a protocol name.
 #: src/Dialogs/AddDialog.vala:24
 msgid "AppSocket/HP JetDirect"
-msgstr ""
+msgstr "AppSocket/HP JetDirect"
 
 #: src/Dialogs/AddDialog.vala:54
 msgid "Finding nearby printers…"
-msgstr ""
+msgstr "Որոնվում են մոտակա տպիչներ…"
 
 #: src/Dialogs/AddDialog.vala:80
 msgid "Refresh"
-msgstr ""
+msgstr "Թարմացնել"
 
 #: src/Dialogs/AddDialog.vala:84 src/Dialogs/AddDialog.vala:217
 #: src/Dialogs/AddDialog.vala:339 src/Widgets/JobRow.vala:78
@@ -110,103 +110,105 @@ msgstr "Չեղարկել"
 
 #: src/Dialogs/AddDialog.vala:86
 msgid "Next"
-msgstr ""
+msgstr "Հաջորդը"
 
 #: src/Dialogs/AddDialog.vala:107
 msgid "Select Printer"
-msgstr ""
+msgstr "Ընտրել տպիչ"
 
 #. Shows the error panel
 #: src/Dialogs/AddDialog.vala:210
 msgid "Impossible to list all available printers"
-msgstr ""
+msgstr "Հնարավոր չէ ցուցադրել բոլոր հասանելի տպիչների ցանկը"
 
 #: src/Dialogs/AddDialog.vala:230
 msgid "Setup Error"
-msgstr ""
+msgstr "Կարգաբերման սխալ"
 
 #: src/Dialogs/AddDialog.vala:246
 msgid "Connection"
-msgstr ""
+msgstr "Միացում"
 
 #: src/Dialogs/AddDialog.vala:251
 msgid "Connection uri must contain “://“"
-msgstr ""
+msgstr "Միացման URI-ն պետք է պարունակի «://»"
 
 #: src/Dialogs/AddDialog.vala:258 src/Views/SuppliesView.vala:25
 msgid "BrandPrinter X3000"
-msgstr ""
+msgstr "BrandPrinter X3000"
 
 #: src/Dialogs/AddDialog.vala:262 src/Views/SuppliesView.vala:28
 msgid "Description"
-msgstr ""
+msgstr "Նկարագրություն"
 
 #: src/Dialogs/AddDialog.vala:267
 msgid "Description cannot be empty"
-msgstr ""
+msgstr "Նկարագրությունը չի կարող դատարկ լինել"
 
 #: src/Dialogs/AddDialog.vala:273
 msgid "Lab 1 or John's desk"
-msgstr ""
+msgstr "Լաբորատորիա 1 կամ Արամի սեղանը"
 
 #: src/Dialogs/AddDialog.vala:276 src/Views/SuppliesView.vala:36
 msgid "Location"
-msgstr ""
+msgstr "Տեղադրություն"
 
 #: src/Dialogs/AddDialog.vala:304
 msgid "Loading…"
-msgstr ""
+msgstr "Բեռնվում է…"
 
 #: src/Dialogs/AddDialog.vala:337
 msgid "Back"
-msgstr ""
+msgstr "Հետ"
 
 #: src/Dialogs/AddDialog.vala:341
 msgid "Add Printer"
-msgstr ""
+msgstr "Ավելացնել տպիչ"
 
 #: src/Dialogs/AddDialog.vala:382
 msgid "Printer Setup"
-msgstr ""
+msgstr "Տպիչի կարգաբերում"
 
 #: src/Dialogs/AddDialog.vala:654
 msgid "Serial"
-msgstr ""
+msgstr "Հաջորդական պորտ"
 
 #: src/Dialogs/AddDialog.vala:657
 msgid "Local Printers"
-msgstr ""
+msgstr "Տեղային տպիչներ"
 
 #: src/Dialogs/AddDialog.vala:660
 msgid "Network Printers"
-msgstr ""
+msgstr "Ցանցային տպիչներ"
 
 #: src/Dialogs/AddDialog.vala:663
 msgid "Available Network Printers"
-msgstr ""
+msgstr "Հասանելի ցանցային տպիչներ"
 
 #: src/Dialogs/AddDialog.vala:702
 msgid "(recommended)"
-msgstr ""
+msgstr "(խորհուրդ է տրվում)"
 
 #: src/Dialogs/ClearQueueDialog.vala:16
 #, c-format
 msgid "Clear all pending and completed jobs from “%s”?"
-msgstr ""
+msgstr "Մաքրե՞լ «%s»-ի բոլոր սպասող և ավարտված առաջադրանքները։"
 
 #: src/Dialogs/ClearQueueDialog.vala:17
 msgid ""
 "All unfinished jobs will be canceled and all print history will be erased."
 msgstr ""
+"Բոլոր չավարտված առաջադրանքները կչեղարկվեն, և տպման ամբողջ պատմությունը կջնջվի"
+"։"
 
 #: src/Dialogs/ClearQueueDialog.vala:22 src/Views/JobsView.vala:37
 msgid "Clear All"
-msgstr ""
+msgstr "Մաքրել բոլորը"
 
 #: src/Dialogs/RemoveDialog.vala:15
 #, c-format
 msgid "Are You Sure You Want To Remove '%s'?"
-msgstr ""
+msgstr "Իսկապե՞ս ուզում եք հեռացնել «%s»-ը։"
 
 #: src/Dialogs/RemoveDialog.vala:16
 #, c-format
@@ -214,6 +216,8 @@ msgid ""
 "By removing '%s' you'll lose all print history and configuration associated "
 "with it."
 msgstr ""
+"«%s»-ը հեռացնելով՝ կկորցնեք դրա հետ կապված տպման ամբողջ պատմությունն ու "
+"կազմաձևումը։"
 
 #: src/Dialogs/RemoveDialog.vala:21
 msgid "Remove"
@@ -222,448 +226,448 @@ msgstr "Հեռացնել"
 #: src/Objects/Job.vala:142
 msgctxt "Print Job"
 msgid "Pending"
-msgstr ""
+msgstr "Սպասման մեջ"
 
 #: src/Objects/Job.vala:144
 msgctxt "Print Job"
 msgid "On Hold"
-msgstr ""
+msgstr "Կասեցված"
 
 #: src/Objects/Job.vala:146
 msgctxt "Print Job"
 msgid "In Progress"
-msgstr ""
+msgstr "Ընթացքի մեջ"
 
 #: src/Objects/Job.vala:148
 msgctxt "Print Job"
 msgid "Stopped"
-msgstr ""
+msgstr "Կանգնեցված"
 
 #: src/Objects/Job.vala:150
 msgctxt "Print Job"
 msgid "Canceled"
-msgstr ""
+msgstr "Չեղարկված"
 
 #: src/Objects/Job.vala:152
 msgctxt "Print Job"
 msgid "Aborted"
-msgstr ""
+msgstr "Ընդհատված"
 
 #: src/Objects/Job.vala:155
 msgctxt "Print Job"
 msgid "Completed"
-msgstr ""
+msgstr "Ավարտված"
 
 #. / Translators: The printer is low on toner
 #: src/Objects/Printer.vala:45
 msgctxt "printer state"
 msgid "Low on toner"
-msgstr ""
+msgstr "Տոները քիչ է"
 
 #. / Translators: The printer has no toner left
 #: src/Objects/Printer.vala:47
 msgctxt "printer state"
 msgid "Out of toner"
-msgstr ""
+msgstr "Տոները վերջացել է"
 
 #. / Translators: "Developer" is a chemical for photo development, http://en.wikipedia.org/wiki/Photographic_developer
 #: src/Objects/Printer.vala:49
 msgctxt "printer state"
 msgid "Low on developer"
-msgstr ""
+msgstr "Երևակիչը քիչ է"
 
 #. / Translators: "Developer" is a chemical for photo development, http://en.wikipedia.org/wiki/Photographic_developer
 #: src/Objects/Printer.vala:51
 msgctxt "printer state"
 msgid "Out of developer"
-msgstr ""
+msgstr "Երևակիչը վերջացել է"
 
 #. / Translators: "marker" is one color bin of the printer
 #: src/Objects/Printer.vala:53
 msgctxt "printer state"
 msgid "Low on a marker supply"
-msgstr ""
+msgstr "Ներկանյութը քիչ է"
 
 #. / Translators: "marker" is one color bin of the printer
 #: src/Objects/Printer.vala:55
 msgctxt "printer state"
 msgid "Out of a marker supply"
-msgstr ""
+msgstr "Ներկանյութը վերջացել է"
 
 #. / Translators: One or more covers on the printer are open
 #: src/Objects/Printer.vala:57
 msgctxt "printer state"
 msgid "Open cover"
-msgstr ""
+msgstr "Կափարիչը բաց է"
 
 #. / Translators: One or more doors on the printer are open
 #: src/Objects/Printer.vala:59
 msgctxt "printer state"
 msgid "Open door"
-msgstr ""
+msgstr "Դռնակը բաց է"
 
 #. / Translators: At least one input tray is low on media
 #: src/Objects/Printer.vala:61
 msgctxt "printer state"
 msgid "Low on paper"
-msgstr ""
+msgstr "Թուղթը քիչ է"
 
 #. / Translators: At least one input tray is empty
 #: src/Objects/Printer.vala:63
 msgctxt "printer state"
 msgid "Out of paper"
-msgstr ""
+msgstr "Թուղթը վերջացել է"
 
 #. / Translators: The printer is offline
 #: src/Objects/Printer.vala:65
 msgctxt "printer state"
 msgid "Offline"
-msgstr ""
+msgstr "Անցանց"
 
 #. / Translators: Someone has stopped the Printer
 #: src/Objects/Printer.vala:67
 msgctxt "printer state"
 msgid "Stopped"
-msgstr ""
+msgstr "Կանգնեցված է"
 
 #. / Translators: The printer marker supply waste receptacle is almost full
 #: src/Objects/Printer.vala:69
 msgctxt "printer state"
 msgid "Waste receptacle almost full"
-msgstr ""
+msgstr "Թափոնների տարան գրեթե լիքն է"
 
 #. / Translators: The printer marker supply waste receptacle is full
 #: src/Objects/Printer.vala:71
 msgctxt "printer state"
 msgid "Waste receptacle full"
-msgstr ""
+msgstr "Թափոնների տարան լիքն է"
 
 #. / Translators: Optical photo conductors are used in laser printers
 #: src/Objects/Printer.vala:73
 msgctxt "printer state"
 msgid "The optical photo conductor is near end of life"
-msgstr ""
+msgstr "Օպտիկական ֆոտոհաղորդիչի ծառայության ժամկետը մոտենում է ավարտին"
 
 #. / Translators: Optical photo conductors are used in laser printers
 #: src/Objects/Printer.vala:75
 msgctxt "printer state"
 msgid "The optical photo conductor is no longer functioning"
-msgstr ""
+msgstr "Օպտիկական ֆոտոհաղորդիչն այլևս չի աշխատում"
 
 #: src/Objects/Printer.vala:149
 msgid "Unnamed Printer"
-msgstr ""
+msgstr "Անանուն տպիչ"
 
 #: src/Objects/Printer.vala:222
 msgid "Ready"
-msgstr ""
+msgstr "Պատրաստ է"
 
 #: src/Views/JobsView.vala:19
 msgid "Print Queue Is Empty"
-msgstr ""
+msgstr "Տպման հերթը դատարկ է"
 
 #: src/Views/JobsView.vala:20
 msgid "There are no pending jobs in the queue."
-msgstr ""
+msgstr "Հերթում սպասող առաջադրանքներ չկան։"
 
 #: src/Views/JobsView.vala:107
 msgid "Completed Jobs"
-msgstr ""
+msgstr "Ավարտված առաջադրանքներ"
 
 #: src/Views/SetupView.vala:47
 msgid "Pages per side:"
-msgstr ""
+msgstr "Էջեր մեկ կողմի վրա՝"
 
 #: src/Views/SetupView.vala:66
 msgctxt "printing option value"
 msgid "Long Edge (Standard)"
-msgstr ""
+msgstr "Երկար եզրով (ստանդարտ)"
 
 #: src/Views/SetupView.vala:68
 msgctxt "printing option value"
 msgid "Short Edge (Flip)"
-msgstr ""
+msgstr "Կարճ եզրով (շրջում)"
 
 #: src/Views/SetupView.vala:122
 msgid "Two-sided:"
-msgstr ""
+msgstr "Երկկողմանի՝"
 
 #: src/Views/SetupView.vala:140
 msgid "Portrait"
-msgstr ""
+msgstr "Ուղղաձիգ"
 
 #: src/Views/SetupView.vala:143
 msgid "Landscape"
-msgstr ""
+msgstr "Հորիզոնական"
 
 #: src/Views/SetupView.vala:146
 msgid "Reverse portrait"
-msgstr ""
+msgstr "Շրջված ուղղաձիգ"
 
 #: src/Views/SetupView.vala:149
 msgid "Reverse landscape"
-msgstr ""
+msgstr "Շրջված հորիզոնական"
 
 #: src/Views/SetupView.vala:158
 msgid "Orientation:"
-msgstr ""
+msgstr "Կողմնորոշում՝"
 
 #: src/Views/SetupView.vala:180
 msgid "Media Size:"
-msgstr ""
+msgstr "Թղթի չափս՝"
 
 #: src/Views/SetupView.vala:196 src/Views/SetupView.vala:349
 msgid "Automatic"
-msgstr ""
+msgstr "Ավտոմատ"
 
 #: src/Views/SetupView.vala:199
 msgid "One Color"
-msgstr ""
+msgstr "Մեկ գույն"
 
 #: src/Views/SetupView.vala:202
 msgid "Color"
-msgstr ""
+msgstr "Գունավոր"
 
 #: src/Views/SetupView.vala:205
 msgid "One Color + Black"
-msgstr ""
+msgstr "Մեկ գույն + սև"
 
 #: src/Views/SetupView.vala:208
 msgid "Greyscale"
-msgstr ""
+msgstr "Մոխրագույնի երանգներ"
 
 #: src/Views/SetupView.vala:211
 msgid "Processed Color"
-msgstr ""
+msgstr "Մշակված գունավոր"
 
 #: src/Views/SetupView.vala:214
 msgid "Processed Greyscale"
-msgstr ""
+msgstr "Մշակված մոխրագույնի երանգներ"
 
 #: src/Views/SetupView.vala:223
 msgid "Color mode:"
-msgstr ""
+msgstr "Գունային ռեժիմ՝"
 
 #: src/Views/SetupView.vala:239
 msgid "Top Bin"
-msgstr ""
+msgstr "Վերին ելքի դարակ"
 
 #: src/Views/SetupView.vala:242
 msgid "Middle Bin"
-msgstr ""
+msgstr "Միջին ելքի դարակ"
 
 #: src/Views/SetupView.vala:245
 msgid "Bottom Bin"
-msgstr ""
+msgstr "Ստորին ելքի դարակ"
 
 #: src/Views/SetupView.vala:248
 msgid "Side Bin"
-msgstr ""
+msgstr "Կողային ելքի դարակ"
 
 #: src/Views/SetupView.vala:251
 msgid "Left Bin"
-msgstr ""
+msgstr "Ձախ ելքի դարակ"
 
 #: src/Views/SetupView.vala:254
 msgid "Right Bin"
-msgstr ""
+msgstr "Աջ ելքի դարակ"
 
 #: src/Views/SetupView.vala:257
 msgid "Center Bin"
-msgstr ""
+msgstr "Կենտրոնական ելքի դարակ"
 
 #: src/Views/SetupView.vala:260
 msgid "Rear Bin"
-msgstr ""
+msgstr "Հետևի ելքի դարակ"
 
 #: src/Views/SetupView.vala:263
 msgid "Face Up Bin"
-msgstr ""
+msgstr "Երեսով վեր ելքի դարակ"
 
 #: src/Views/SetupView.vala:266
 msgid "Face Down Bin"
-msgstr ""
+msgstr "Երեսով վար ելքի դարակ"
 
 #: src/Views/SetupView.vala:269
 msgid "Large Capacity Bin"
-msgstr ""
+msgstr "Մեծ տարողության ելքի դարակ"
 
 #: src/Views/SetupView.vala:272
 msgid "My Mailbox"
-msgstr ""
+msgstr "Իմ փոստարկղը"
 
 #: src/Views/SetupView.vala:277
 #, c-format
 msgid "Stacker %d"
-msgstr ""
+msgstr "Դիզիչ %d"
 
 #: src/Views/SetupView.vala:280
 #, c-format
 msgid "Mailbox %d"
-msgstr ""
+msgstr "Փոստարկղ %d"
 
 #: src/Views/SetupView.vala:283 src/Views/SetupView.vala:413
 #, c-format
 msgid "Tray %d"
-msgstr ""
+msgstr "Դարակ %d"
 
 #: src/Views/SetupView.vala:296
 msgid "Output Tray:"
-msgstr ""
+msgstr "Ելքի դարակ՝"
 
 #: src/Views/SetupView.vala:312
 msgid "Draft"
-msgstr ""
+msgstr "Սևագիր"
 
 #: src/Views/SetupView.vala:315
 msgid "Normal"
-msgstr ""
+msgstr "Սովորական"
 
 #: src/Views/SetupView.vala:318
 msgid "High"
-msgstr ""
+msgstr "Բարձր"
 
 #: src/Views/SetupView.vala:324
 msgid "Quality:"
-msgstr ""
+msgstr "Որակ՝"
 
 #: src/Views/SetupView.vala:340
 msgid "Paper Allocation"
-msgstr ""
+msgstr "Թղթի բաշխում"
 
 #: src/Views/SetupView.vala:343
 msgid "Alternate Tray"
-msgstr ""
+msgstr "Այլընտրանքային դարակ"
 
 #: src/Views/SetupView.vala:346
 msgid "Alternate Roll"
-msgstr ""
+msgstr "Այլընտրանքային գլանափաթեթ"
 
 #: src/Views/SetupView.vala:352
 msgid "Bottom"
-msgstr ""
+msgstr "Ստորին"
 
 #: src/Views/SetupView.vala:355
 msgid "By-pass Tray"
-msgstr ""
+msgstr "Շրջանցիկ դարակ"
 
 #: src/Views/SetupView.vala:358
 msgid "Center"
-msgstr ""
+msgstr "Կենտրոն"
 
 #: src/Views/SetupView.vala:361
 msgid "Continuous Autofeed"
-msgstr ""
+msgstr "Անընդհատ ավտոմատ մատուցում"
 
 #: src/Views/SetupView.vala:365
 msgid "Disk"
-msgstr ""
+msgstr "Սկավառակ"
 
 #: src/Views/SetupView.vala:368
 msgid "Envelope"
-msgstr ""
+msgstr "Ծրար"
 
 #: src/Views/SetupView.vala:371
 msgid "Hagaki"
-msgstr ""
+msgstr "Hagaki"
 
 #: src/Views/SetupView.vala:374
 msgid "Large Capacity"
-msgstr ""
+msgstr "Մեծ տարողություն"
 
 #: src/Views/SetupView.vala:377
 msgid "Left"
-msgstr ""
+msgstr "Ձախ"
 
 #: src/Views/SetupView.vala:380
 msgid "Main Tray"
-msgstr ""
+msgstr "Հիմնական դարակ"
 
 #: src/Views/SetupView.vala:383
 msgid "Main Roll"
-msgstr ""
+msgstr "Հիմնական գլանափաթեթ"
 
 #: src/Views/SetupView.vala:386
 msgid "Manual"
-msgstr ""
+msgstr "Ձեռքով"
 
 #: src/Views/SetupView.vala:389
 msgid "Middle"
-msgstr ""
+msgstr "Միջին"
 
 #: src/Views/SetupView.vala:392
 msgid "Photo"
-msgstr ""
+msgstr "Լուսանկար"
 
 #: src/Views/SetupView.vala:396
 msgid "Rear"
-msgstr ""
+msgstr "Հետևի"
 
 #: src/Views/SetupView.vala:399
 msgid "Right"
-msgstr ""
+msgstr "Աջ"
 
 #: src/Views/SetupView.vala:402
 msgid "Side"
-msgstr ""
+msgstr "Կողային"
 
 #: src/Views/SetupView.vala:405
 msgid "Top"
-msgstr ""
+msgstr "Վերին"
 
 #: src/Views/SetupView.vala:410
 #, c-format
 msgid "Roll %d"
-msgstr ""
+msgstr "Գլանափաթեթ %d"
 
 #: src/Views/SetupView.vala:426
 msgid "Paper Source:"
-msgstr ""
+msgstr "Թղթի աղբյուր՝"
 
 #: src/Views/SuppliesView.vala:33
 msgid "Lab 1 or John's Desk"
-msgstr ""
+msgstr "Լաբորատորիա 1 կամ Արամի սեղանը"
 
 #: src/Views/SuppliesView.vala:117
 msgid "Black (PGBK)"
-msgstr ""
+msgstr "Սև (PGBK)"
 
 #: src/Views/SuppliesView.vala:120
 msgid "Black (BK)"
-msgstr ""
+msgstr "Սև (BK)"
 
 #: src/Views/SuppliesView.vala:124
 msgid "Black"
-msgstr ""
+msgstr "Սև"
 
 #: src/Views/SuppliesView.vala:128
 msgid "Yellow"
-msgstr ""
+msgstr "Դեղին"
 
 #: src/Views/SuppliesView.vala:132
 msgid "Cyan"
-msgstr ""
+msgstr "Երկնագույն"
 
 #: src/Views/SuppliesView.vala:136
 msgid "Magenta"
-msgstr ""
+msgstr "Մանուշակակարմիր"
 
 #: src/Views/SuppliesView.vala:138
 msgid "Tri-color"
-msgstr ""
+msgstr "Եռագույն"
 
 #: src/Widgets/JobRow.vala:153
 msgid "Resume"
-msgstr ""
+msgstr "Շարունակել"
 
 #: src/Widgets/JobRow.vala:158
 msgid "Pause"
-msgstr ""
+msgstr "Դադարեցնել"
 
 #: src/Widgets/PrinterRow.vala:41
 msgid "Remove this printer"
-msgstr ""
+msgstr "Հեռացնել այս տպիչը"
 
 #: src/Widgets/PrinterRow.vala:128
 msgid "Disabled"
-msgstr ""
+msgstr "Անջատված"
