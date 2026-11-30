@@ -8,96 +8,103 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-30 16:57+0000\n"
-"PO-Revision-Date: 2019-05-09 18:15-0700\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-01 19:05+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
+"printers-plug-extra/hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/printers.metainfo.xml.in:10
 msgid "Printer Settings"
-msgstr ""
+msgstr "Տպիչի կարգավորումներ"
 
 #: data/printers.metainfo.xml.in:11
 msgid "Configure printers, manage print queues, and view ink levels"
-msgstr ""
+msgstr "Կազմաձևել տպիչները, կառավարել տպման հերթերն և դիտել թանաքի մակարդակները"
 
 #: data/printers.metainfo.xml.in:34
 msgid "elementary, Inc."
-msgstr ""
+msgstr "elementary, Inc."
 
 #: data/printers.metainfo.xml.in:42 data/printers.metainfo.xml.in:54
 #: data/printers.metainfo.xml.in:64 data/printers.metainfo.xml.in:78
 #: data/printers.metainfo.xml.in:105 data/printers.metainfo.xml.in:114
 #: data/printers.metainfo.xml.in:123
 msgid "Minor updates:"
-msgstr ""
+msgstr "Փոքր թարմացումներ՝"
 
 #: data/printers.metainfo.xml.in:44 data/printers.metainfo.xml.in:57
 #: data/printers.metainfo.xml.in:68 data/printers.metainfo.xml.in:80
 #: data/printers.metainfo.xml.in:107 data/printers.metainfo.xml.in:116
 #: data/printers.metainfo.xml.in:125
 msgid "Updated translations"
-msgstr ""
+msgstr "Թարմացված թարգմանություններ"
 
 #: data/printers.metainfo.xml.in:56
 msgid "Restore sidebar position"
-msgstr ""
+msgstr "Վերականգնվել է կողագոտու դիրքի հիշումը"
 
 #: data/printers.metainfo.xml.in:66
 msgid "Improved screen reader support"
-msgstr ""
+msgstr "Բարելավվել է էկրանի ընթերցիչի աջակցությունը"
 
 #: data/printers.metainfo.xml.in:67
 msgid "Provide feedback for form validation when adding printers"
-msgstr ""
+msgstr "Տպիչներ ավելացնելիս ավելացվել է ձևի ստուգման հետադարձ կապ"
 
 #: data/printers.metainfo.xml.in:87
 msgid "New Features:"
-msgstr ""
+msgstr "Նոր հնարավորություններ՝"
 
 #: data/printers.metainfo.xml.in:89
 msgid "Allow clearing the queue for each printer"
-msgstr ""
+msgstr "Ավելացվել է յուրաքանչյուր տպիչի հերթը մաքրելու հնարավորություն"
 
 #: data/printers.metainfo.xml.in:91
 msgid "Improvements:"
-msgstr ""
+msgstr "Բարելավումներ՝"
 
 #: data/printers.metainfo.xml.in:93
 msgid "Improved job row layout"
-msgstr ""
+msgstr "Բարելավվել է տպման առաջադրանքների տողերի դասավորությունը"
 
 #: data/printers.metainfo.xml.in:94
 msgid "Show the supported language for each driver"
-msgstr ""
+msgstr "Ավելացվել է յուրաքանչյուր սարքավարման ծրագրի աջակցվող լեզվի ցուցադրում"
 
 #: data/printers.metainfo.xml.in:95
 msgid "Show color names below ink levels"
-msgstr ""
+msgstr "Թանաքի մակարդակների ներքևում ավելացվել են գույների անունները"
 
 #: data/printers.metainfo.xml.in:96
 msgid "Avoid expanding the window for printers with many ink levels"
 msgstr ""
+"Կանխվել է պատուհանի ընդլայնումը թանաքի շատ մակարդակներ ունեցող տպիչների "
+"դեպքում"
 
 #: data/printers.metainfo.xml.in:97
 msgid "Use newer add/remove list pattern"
-msgstr ""
+msgstr "Ավելացման և հեռացման ցանկում կիրառվել է նոր ձևաչափ"
 
 #: data/printers.metainfo.xml.in:99
 msgid "Fixes:"
-msgstr ""
+msgstr "Շտկումներ՝"
 
 #: data/printers.metainfo.xml.in:101
 msgid "Update sidebar after adding or removing printer"
-msgstr ""
+msgstr "Ապահովվել է կողագոտու թարմացումը տպիչ ավելացնելուց կամ հեռացնելուց հետո"
 
 #: data/printers.metainfo.xml.in:102
 msgid "Update sidebar after enabling or disabling printer"
-msgstr ""
+msgstr "Ապահովվել է կողագոտու թարմացումը տպիչը միացնելուց կամ անջատելուց հետո"
 
 #: data/printers.metainfo.xml.in:103
 msgid "Update job list after job state change"
 msgstr ""
+"Ապահովվել է առաջադրանքների ցանկի թարմացումն առաջադրանքի վիճակի "
+"փոփոխությունից հետո"
