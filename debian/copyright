@@ -1,5 +1,5 @@
 Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Source: https://github.com/elementary/switchboard-plug-printers
+Source: https://github.com/elementary/settings-printers
 
 Files: *
 Copyright: Copyright (C) 2011-2015 Sergey "Shnatsel" Davidoff <shnatsel@gmail.com>
